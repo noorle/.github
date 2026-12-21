@@ -1,4 +1,4 @@
-# Noorle — The Agent Runtime
+# Noorle
 
 [Noorle Platform](https://noorle.com/platform/) gives AI agents one secure MCP endpoint: built-in tools, custom WASM plugins, and 1,000+ connectors — auth, rate limits, and audit logs included.
 
@@ -13,7 +13,7 @@ Works with any MCP-compatible client — Claude Desktop, Claude Code, Cursor, Co
 ## Build with a coding assistant
 
 - Install [Noorle Skills](https://github.com/noorle/skills) to help your coding assistant build plugins, review workflows and troubleshoot approvals.
-- Connect the [management MCP server](https://noorle.com/docs/reference/management-api/mcp-server) to inspect agents or edit workflow drafts in your Platform account. The Codex and Claude Code plugins already include this connection.
+- Connect the [management MCP server](https://noorle.com/docs/reference/management-api/mcp-server) to inspect agents or edit workflow drafts in your Platform account. The Cursor, Codex, and Claude Code plugins include this connection.
 
 ## Get started
 
